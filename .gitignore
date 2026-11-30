@@ -1,0 +1,11 @@
+# Não versionar exportações ou credenciais
+.env
+.env.*
+credentials*.json
+*.xlsx
+*.xls
+*.gs
+*.pdf
+exports/
+backups/
+production/
