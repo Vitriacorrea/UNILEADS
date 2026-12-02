@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H08-A: consolidação da visão de leitura
+
+- Candidata sintética de leitura integra interfaces S12, motor de elegibilidade H06-A, snapshot H06-B e painel agregado comercial/AVA. Helpers puros extraídos do legado; executor de escrita, log e canal não incorporados. ID não configurado, publicação e escrita desabilitadas.
+- 25/25 novos testes no bundle; 169/169 regressões nas suítes originais S12 e H06-A/B/C/D (194 verificações parcialmente sobrepostas). Testes locais; ZIP e manifesto verificados. Matriz de integração e pacote interno arquivados privadamente.
+- Pendentes: homologação visual e nativa em cópia exclusiva, catálogo institucional, integração de consumidores legados e demais CRMs, políticas adicionais, segurança global, aplicação normal e escrita ampliada. Captura sequencial não garante snapshot atômico. Release bloqueada; produção preservada.
+
 ## 2026-12-02 — H07-B: consulta nativa após restauração
 
 - Operadora relatou retorno REVERTIDO, lado ANTES, nove eventos após reinstalação do código na cópia de recuperação. Nova comparação direta dos quatro intervalos confirma igualdade com o backup em valores, fórmulas, formatação retornada, validações e notas. Referências encadeadas e configuração regional preservadas.
