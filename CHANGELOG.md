@@ -1,5 +1,12 @@
 # Histórico de evolução
 
+## 2026-12-02 — S10: elegibilidade comercial experimental
+
+- Motor puro de classificação por registro, com justificativas de exclusão e revisão, validação de datas, identidade composta e atribuição de evento separada da apuração por período.
+- 42 verificações sintéticas aprovadas e 12 comparações diretas com o legado (9 classificações coincidentes e 3 mudanças intencionais verificadas).
+- Sem execução em produção: integração, validação de vocabulário e identidade, reconciliação oficial e homologação no Apps Script continuam pendentes. Nenhum dado institucional publicado.
+
+
 ## 2026-12-02 — S09: reconciliação comercial
 
 - Revisão de consistência entre snapshots de metas e planejamento por código de evento; divergências sinalizadas sem escolher uma fonte automaticamente.
