@@ -52,3 +52,9 @@ Não publicar métricas institucionais reais como demonstração.
 - [x] Executar 24 novas verificações e repetir 104 verificações S06.
 - [ ] Homologar laboratório no Apps Script e validar métricas oficiais e categorias em ambiente autorizado.
 - [ ] Refatorar legado por domínio, revisar dependências e validar ordem de inicialização.
+
+## S09 — Reconciliação comercial
+- [x] Revisar consistência dos snapshots e mapear divergências de classificação, calendário e contagens.
+- [x] Prototipar validação por código e limites semestrais; 24 verificações locais aprovadas.
+- [ ] Criar fixture comercial de elegibilidade e reconciliar registros brutos, incluindo exclusões, datas, duplicidades e eventos concorrentes.
+- [ ] Validar classificação, período e atualidade das fontes; homologar e integrar ao dashboard.
