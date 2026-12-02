@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H07-B: consulta nativa após restauração
+
+- Operadora relatou retorno REVERTIDO, lado ANTES, nove eventos após reinstalação do código na cópia de recuperação. Nova comparação direta dos quatro intervalos confirma igualdade com o backup em valores, fórmulas, formatação retornada, validações e notas. Referências encadeadas e configuração regional preservadas.
+- Evidência privada arquivada. Consulta nativa aprovada no cenário sintético; instalação relatada, hashes não recalculados independentemente nesta etapa. Não houve escrita na cópia restaurada. Escopos, acionadores, inspeção visual, backup fora da conta, aplicação normal e integração dos demais módulos pendentes. Release bloqueada; produção preservada.
+
 ## 2026-12-02 — H07-A: backup nativo e restauração de teste
 
 - Criadas duas cópias independentes e privadas: backup do laboratório de escrita e restauração derivada do backup. Comparação dos quatro intervalos contratados confirma igualdade dos valores, fórmulas, formatos de célula, validações, notas e dados efetivos retornados; estrutura e configuração regional preservadas, nove eventos no diário.
