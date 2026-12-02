@@ -2,7 +2,7 @@
 
 Sistema integrado de gestão educacional e inteligência operacional, desenvolvido com JavaScript, Google Apps Script e Google Sheets.
 
-> Case de portfólio. Documentação anonimizada, sem dados de estudantes, credenciais ou acesso ao ambiente de produção. Versão de referência: RC2 (candidata à produção).
+> Case de portfólio. Documentação anonimizada, sem dados de estudantes, credenciais ou acesso ao ambiente de produção. Versão de referência: RC12.5 (candidata em revisão); evolução 1.0 em desenvolvimento.
 
 ## Problema
 Processos comerciais, acadêmicos e administrativos distribuídos entre relatórios, controles e históricos dificultavam a priorização de atividades, a rastreabilidade e a análise gerencial.
@@ -45,5 +45,9 @@ flowchart LR
 - [Roadmap](ROADMAP.md)
 - [Exemplo sintético](examples/atendimentos.csv)
 
+## Processo de engenharia
+
+O desenvolvimento combina levantamento de requisitos, regras de negócio, análise de dependências, planejamento por sprints, testes locais e homologação em ambiente separado. As entregas públicas são sintetizadas e não contêm código de produção, dados de estudantes ou acesso aos sistemas internos.
+
 ## Estado
-Módulos de gestão e bases RAW desenvolvidos incrementalmente e homologados pela operadora em diversos ciclos. RC2 reorganiza o menu; a homologação integral de produção e o redesign completo ainda são pendências. Não há neste repositório código de produção nem dados reais. Não é um produto oficial da instituição.
+Módulos de gestão e bases RAW desenvolvidos incrementalmente. A RC12.5 é a referência interna para a reestruturação 1.0. As três primeiras sprints incluem diagnóstico estático, inventário de abas, proposta de navegação e protótipo de central de auditoria com testes locais. A homologação integrada, a implantação e a medição de impacto continuam pendentes. Não há neste repositório código de produção nem dados reais. Não é um produto oficial da instituição.
