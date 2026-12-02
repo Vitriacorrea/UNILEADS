@@ -1,5 +1,12 @@
 # Histórico de evolução
 
+## 2026-12-02 — S11: refatoração incremental
+
+- Núcleo de seis funções puras compartilhadas, com 13 pontos de adaptação entre a candidata integrada e os protótipos comerciais. Contratos legados e experimentais não equivalentes preservados.
+- Bundle reproduzível com os módulos S06, S09 e S10; os novos motores ainda não substituem consumidores oficiais. 170 verificações de regressão e 15 grupos diferenciais aprovados localmente, sem diferenças nas amostras sintéticas testadas.
+- Integração dos demais protótipos, migração de consumidores e homologação no Apps Script continuam pendentes. Não houve alteração em produção.
+
+
 ## 2026-12-02 — S10: elegibilidade comercial experimental
 
 - Motor puro de classificação por registro, com justificativas de exclusão e revisão, validação de datas, identidade composta e atribuição de evento separada da apuração por período.
