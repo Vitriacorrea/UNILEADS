@@ -1,5 +1,15 @@
 # Histórico de evolução
 
+## 2026-12-02 — Evolução 1.0 (em desenvolvimento)
+
+- RC12.5 adotada como referência de revisão, sem declarar homologação integral.
+- Sprint 01: diagnóstico estático, requisitos e identificação de conflitos entre validação e importação.
+- Sprint 02: classificação de navegação e protótipo de inventário somente leitura; proteção de abas não classificadas.
+- Sprint 03: inventário de metadados e protótipo de centralização de auditorias com testes locais.
+- Documentação de produto e demonstração sintética preparadas separadamente do ambiente interno.
+
+As entregas são de diagnóstico e prototipação; implantação e testes integrados continuam pendentes.
+
 ## Parte I — Gestão operacional
 Dashboard comercial, elegibilidade de metas, tarefas e pós-venda.
 
