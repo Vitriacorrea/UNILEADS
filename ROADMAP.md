@@ -45,3 +45,10 @@ Não publicar métricas institucionais reais como demonstração.
 - [x] Documentar gates de aceite e plano de rollback.
 - [ ] Aprovar critérios de prioridade, validar identidade e conciliar histórico antes de integrar.
 - [ ] Demonstrar rollback em ambiente autorizado e obter aceite explícito antes da implantação.
+
+## S08 — Arquitetura e painel experimental
+- [x] Separar cinco partes da S06 e comprovar reconstrução idêntica.
+- [x] Prototipar painel agregado de leitura e atualizar laboratório sintético.
+- [x] Executar 24 novas verificações e repetir 104 verificações S06.
+- [ ] Homologar laboratório no Apps Script e validar métricas oficiais e categorias em ambiente autorizado.
+- [ ] Refatorar legado por domínio, revisar dependências e validar ordem de inicialização.
