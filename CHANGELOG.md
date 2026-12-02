@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-D: integridade e reversão simulada
+
+- Planos determinísticos com fingerprints SHA-256 das entradas contratadas, recálculo antes de aplicar em memória, proteção de campos e fórmulas, histórico encadeado com referência externa, bloqueio de replay e reversão da última operação sem sobrescrever edições posteriores.
+- 31/31 novos testes locais; regressões H06-C 37/37, H06-B 26/26 e H06-A 55/55, com sobreposição parcial. Manifesto e ZIP verificados. Escopo restrito aos módulos comercial e AVA; nenhum executor nativo ou gravação.
+- Histórico e backup apenas em memória, sem autenticação de autoria, persistência, lock ou transação nativa. Planos em revisão bloqueados provisoriamente; distinguir avisos importáveis de erros críticos antes da escrita. Fixture ampliada, recuperação após falhas, demais módulos e políticas adicionais pendentes. Release bloqueada; pacote interno privado.
+
 ## 2026-12-02 — H06-C: planejamento seguro de atualização de CRMs
 
 - Prévia local de importação AVA por identidade completa do registro, prioridade operacional aprovada, adoção inequívoca de legado e preservação de campos manuais; atualização restrita de três campos oficiais do CRM comercial; verificação de autorização de recuperação por chave exata, sem presumir reabertura.
