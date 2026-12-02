@@ -1,5 +1,12 @@
 # Histórico de evolução
 
+## 2026-12-02 — S13: auditoria de contratos e consumidores
+
+- Inventário lexical de dependências comerciais e comparação reproduzível de contratos antigos e experimentais. Foram identificados dois consumidores de produtividade ainda vinculados a um predicado de elegibilidade distinto.
+- 25/25 cenários sintéticos confirmados, incluindo divergências em flags, ingresso, datas, duplicidade, classificação de eventos e categorias de apuração. Resultado confirma o diagnóstico, não a resolução das divergências. Regressões S04 (33/33) e S12 (20/20) reexecutadas separadamente.
+- Candidata S11 preservada. A correção independente de fidelização não foi incorporada porque a candidata já trata a identidade de registros e encaminha casos incompletos à revisão.
+- Próximos gates: aprovação das políticas divergentes, homologação nativa sintética, comparação dos consumidores e migração autorizada com restauração testada. Sem dados reais, código interno publicado ou alteração em produção.
+
 ## 2026-12-02 — S12: integração do laboratório de leitura
 
 - Laboratório sintético separado combina consulta, auditoria, painel gerencial, priorização experimental de alertas e validação comercial; preserva os contratos dos motores anteriores e não instala rotinas de escrita.
