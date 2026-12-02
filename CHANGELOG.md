@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H07-A: backup nativo e restauração de teste
+
+- Criadas duas cópias independentes e privadas: backup do laboratório de escrita e restauração derivada do backup. Comparação dos quatro intervalos contratados confirma igualdade dos valores, fórmulas, formatos de célula, validações, notas e dados efetivos retornados; estrutura e configuração regional preservadas, nove eventos no diário.
+- Código de restauração parametrizado exclusivamente para a cópia de teste, com alteração apenas de ID e título e verificação sintática. Plano de contingência e evidências privadas arquivados. Nenhuma execução do script restaurado; teste de consulta, escopos, acionadores, inspeção visual e verificação global pendentes.
+- Cópias no mesmo Drive não equivalem a backup independente da conta. Produção e laboratório de origem não alterados. Release bloqueada.
+
 ## 2026-12-02 — H06-E: ciclo nativo de reversão concluído
 
 - Retorno da operadora REVERTIDO confirmado por leitura direta. Valores e fórmulas dos intervalos monitorados de CRM e RAW coincidem com o backup inicial; quatro abas visíveis e marcador preservados. Nove eventos sequenciais com referências encadeadas, incluindo REVERTENDO e REVERTIDO.
