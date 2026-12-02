@@ -1,5 +1,13 @@
 # Histórico de evolução
 
+## 2026-12-02 — S08: arquitetura e painel experimental
+
+- Separação inicial da candidata S06 em cinco partes com reconstrução verificável por SHA-256, sem alterar os bytes originais. O legado ainda não foi refatorado por domínio.
+- Novo painel experimental de leitura agregada, com distinção entre registros e identificadores únicos; fontes indisponíveis não são interpretadas como zero e categorias desconhecidas são agrupadas.
+- Laboratório sintético atualizado, sem implantação em produção. 24 novas verificações locais aprovadas e 104 verificações de regressão S06 reexecutadas com sucesso.
+- Indicadores oficiais de vendas, metas e demais regras de elegibilidade, modularização completa e homologação Apps Script seguem pendentes.
+
+
 ## 2026-12-02 — S07: preparação de release
 
 - Protótipo independente e somente leitura de priorização de alertas por grupo; parâmetros explícitos ainda sujeitos a aprovação.
