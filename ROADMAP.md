@@ -39,3 +39,9 @@ Os itens marcados representam somente as entregas descritas, não a implantaçã
 - [ ] Revisão de privacidade e autorização antes de eventual publicação pública.
 
 Não publicar métricas institucionais reais como demonstração.
+
+## Preparação de release S07
+- [x] Prototipar priorização de alertas com critérios configuráveis e 19 verificações locais.
+- [x] Documentar gates de aceite e plano de rollback.
+- [ ] Aprovar critérios de prioridade, validar identidade e conciliar histórico antes de integrar.
+- [ ] Demonstrar rollback em ambiente autorizado e obter aceite explícito antes da implantação.
