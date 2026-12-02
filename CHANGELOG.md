@@ -1,5 +1,12 @@
 # Histórico de evolução
 
+## 2026-12-02 — S12: integração do laboratório de leitura
+
+- Laboratório sintético separado combina consulta, auditoria, painel gerencial, priorização experimental de alertas e validação comercial; preserva os contratos dos motores anteriores e não instala rotinas de escrita.
+- Comparação preliminar entre fontes de planejamento e elegibilidade com resultados inconclusivos quando faltam dados. Concordância não comprova exatidão oficial; regras divergentes continuam pendentes de aprovação.
+- 20/20 novas verificações de integração com mocks. Reexecução separada das suítes originais: 170/170 S11, 19/19 S07, 24/24 S08 e 15/15 grupos diferenciais. Não constitui cobertura integral ou homologação em Apps Script.
+- Candidata técnica S11 preservada. Próximos gates: homologação em ambiente sintético nativo, revisão de consumidores e políticas divergentes, validação institucional autorizada e teste de restauração. Nenhuma mudança em produção, nem publicação de código interno ou dados reais.
+
 ## 2026-12-02 — S11: refatoração incremental
 
 - Núcleo de seis funções puras compartilhadas, com 13 pontos de adaptação entre a candidata integrada e os protótipos comerciais. Contratos legados e experimentais não equivalentes preservados.
