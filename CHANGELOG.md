@@ -1,5 +1,15 @@
 # Histórico de evolução
 
+## 2026-12-02 — Sprint 04 (Alpha, não homologada)
+
+- Alinhamento da identidade de registros entre auditoria e importação, distinguindo linhas idênticas de observações distintas.
+- Processamento independente de fontes, mantendo as dependências oficiais compartilhadas e sinalizando falhas parciais.
+- Validação de elegibilidade por vínculo e ciclo, sem presumir autorização operacional por situação acadêmica.
+- Revisão da semântica dos indicadores de registros e pessoas únicas.
+- 33 verificações locais aprovadas, incluindo execução do importador com infraestrutura simulada; 16 cenários de homologação em ambiente separado ainda pendentes.
+
+Nenhuma implantação em produção realizada nesta sprint. Código interno e evidências restritas permanecem fora deste repositório público.
+
 ## 2026-12-02 — Evolução 1.0 (em desenvolvimento)
 
 - RC12.5 adotada como referência de revisão, sem declarar homologação integral.
