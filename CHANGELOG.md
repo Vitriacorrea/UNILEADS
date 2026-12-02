@@ -1,5 +1,15 @@
 # Histórico de evolução
 
+## 2026-12-02 — Sprint 05 (Alpha, não homologada)
+
+- Protótipo integrado de interface lateral com navegação gerencial pelos cinco painéis e indicação da data de consolidação, sem confundir essa data com atualidade das fontes.
+- Consulta individual somente leitura em 11 fontes por identificador exato, mantendo registros e vínculos separados, com indicação de fontes indisponíveis e limites de exibição.
+- Fontes sem identificador inequívoco ficaram fora da consulta; campos retornados limitados ao necessário.
+- 28 verificações locais da interface e da lógica de consulta aprovadas, além de 33 verificações de regressão da candidata anterior. Demonstração sintética preparada.
+- 18 cenários de homologação S05 pendentes; redesign integral, indicadores e integração das sprints anteriores ainda não concluídos.
+
+Nenhuma implantação em produção nesta sprint. Código interno e dados reais não publicados.
+
 ## 2026-12-02 — Sprint 04 (Alpha, não homologada)
 
 - Alinhamento da identidade de registros entre auditoria e importação, distinguindo linhas idênticas de observações distintas.
