@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — S16: consolidação do portfólio
+
+- Case técnico, apresentação em PDF, roteiro de entrevistas e demonstração independente com dados fictícios preparados. Publicação do HTML demonstrativo e do case técnico, sem código institucional.
+- 11/11 verificações executadas no Chromium: deduplicação, identidade de pessoas e registros, filtros, busca, indisponibilidade, reset, layout móvel e ausência de erros JavaScript no fluxo testado.
+- As 16 sprints planejadas possuem entregáveis documentados. A release 1.0 continua bloqueada por homologação nativa, aprovação de políticas, migração e restauração autorizada. Nenhuma alteração em produção; métricas de impacto operacional não validadas.
+
 ## 2026-12-02 — S15: segurança e recuperação de artefatos
 
 - Restaurador local com validação de manifesto, tamanho, SHA-256 e caminhos, sem sobrescrever destinos existentes. 18/18 testes aprovados, incluindo arquivos adulterados, ausentes, duplicados e caminhos inseguros.
