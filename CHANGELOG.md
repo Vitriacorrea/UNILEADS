@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: recuperação após escrita nativa
+
+- Operadora relatou APLICADO_RECUPERADO. Leitura direta confirmou sete eventos sequenciais com referências encadeadas, três campos oficiais preenchidos e preservação dos campos manuais e da fórmula no intervalo monitorado. Tentativa intermediária bloqueada por fase não reconciliada e posteriormente reconciliada.
+- Evidência privada arquivada. Hashes não recalculados nesta etapa; reversão, integridade global, permissões e backup externo pendentes. Release bloqueada.
+
 ## 2026-12-02 — H06-E: interrupção antes da escrita e reconciliação
 
 - Resultados da operadora confirmam interrupção simulada anterior à escrita e reconciliação SEM_ESCRITA. Leitura direta limitada confirma três eventos encadeados, três campos oficiais ainda vazios, campos manuais, fórmula e fonte iguais ao baseline. SHA-256 dos dois novos eventos recalculados localmente e coincidentes; evento inicial não recalculado nesta etapa.
