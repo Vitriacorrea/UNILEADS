@@ -12,7 +12,9 @@
 - [ ] Homologar consulta S05, revisar indicadores e concluir redesign dos dashboards.
 - [x] Integrar protótipos de navegação e auditoria na candidata S06.
 - [x] Executar regressões locais S02–S05 e testes de integração S06: 104 verificações aprovadas.
-- [ ] Executar homologação em ambiente isolado com fixture sintética; testar rotinas completas somente em ambiente autorizado.
+- [x] Preparar laboratório de leitura isolado e validar 14 verificações locais, incluindo 8 cenários do checklist.
+- [ ] Converter fixture sintética, vincular laboratório e executar checklist real no Apps Script.
+- [ ] Testar rotinas completas somente em ambiente institucional autorizado.
 - [ ] Revisar escopos, gatilhos, propriedades, desempenho, indicadores e plano de rollback.
 - [ ] Sprint 06 — testes de regressão e homologação integrada.
 - [ ] Sprint 07 — release 1.0, documentação definitiva e plano de rollback.
