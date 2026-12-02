@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: ciclo nativo de reversão concluído
+
+- Retorno da operadora REVERTIDO confirmado por leitura direta. Valores e fórmulas dos intervalos monitorados de CRM e RAW coincidem com o backup inicial; quatro abas visíveis e marcador preservados. Nove eventos sequenciais com referências encadeadas, incluindo REVERTENDO e REVERTIDO.
+- Aprovação restrita ao ciclo sintético de três células. Hashes não recalculados nesta etapa, formatação e validações não reavaliadas independentemente. Evidência privada arquivada; aplicação normal, permissões, acionadores, integridade global, cenários negativos adicionais e restauração externa pendentes. Release bloqueada.
+
 ## 2026-12-02 — H06-E: recuperação após escrita nativa
 
 - Operadora relatou APLICADO_RECUPERADO. Leitura direta confirmou sete eventos sequenciais com referências encadeadas, três campos oficiais preenchidos e preservação dos campos manuais e da fórmula no intervalo monitorado. Tentativa intermediária bloqueada por fase não reconciliada e posteriormente reconciliada.
