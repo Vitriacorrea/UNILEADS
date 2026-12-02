@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H04: reexecução integrada e detalhes de consulta
+
+- Operadora forneceu nova saída nativa S12 após ajuste regional: seis blocos de resultados coincidem integralmente com H02, incluindo 10 indicadores de referência. Consulta expandida confirma dois vínculos distintos, três linhas brutas AVA (duas distintas), acompanhamento e recuperação sem autorização presumida.
+- Duas fontes sintéticas conferidas diretamente pelo conector; evidência privada arquivada. Execução Apps Script relatada, não observada diretamente. Repetibilidade demonstrada para este cenário, não para todos os dados.
+- Revisão de escopos/gatilhos, fuso do projeto, integridade global, cenários negativos e mutadores, políticas e restauração nativa continuam pendentes. Release bloqueada; nenhuma alteração em produção.
+
 ## 2026-12-02 — H04: consistência de consultas e configuração regional (parcial)
 
 - Capturas da operadora confirmam consulta positiva com duas linhas de vínculos oficiais, três linhas brutas de alertas e registros de acompanhamento; consulta negativa apresenta zero resultados nas 11 fontes.
