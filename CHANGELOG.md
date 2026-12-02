@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: preparação nativa do plano
+
+- Resultado fornecido pela operadora: PREPARADO, três patches. Leitura direta dos intervalos sintéticos confirma primeiro evento do diário com backup, hash do plano coincidente, campos oficiais ainda vazios, campos manuais e fórmula preservados. Evidência privada arquivada; hash do evento não revalidado independentemente nesta leitura.
+- Próximo gate: simular interrupção anterior à escrita e reconciliar, antes de testar interrupção posterior. Backup integral externo, permissões e demais cenários pendentes. Release bloqueada.
+
 ## 2026-12-02 — H06-E: setup nativo e estado de referência
 
 - Capturas da operadora e leitura direta confirmam quatro abas sintéticas, configuração regional, marcador, linha fictícia do CRM com três campos oficiais vazios, campos manuais preenchidos, fórmula de controle preservada, fonte de referência e diário sem eventos no intervalo inspecionado.
