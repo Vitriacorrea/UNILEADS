@@ -1,5 +1,13 @@
 # Histórico de evolução
 
+## 2026-12-02 — Laboratório seguro S06
+
+- Subconjunto de leitura isolado para homologação das interfaces, sem rotinas legadas de escrita nem gatilhos de atualização.
+- Verificação de ID e marcador do ambiente sintético; escopo restrito à planilha atual.
+- 14 verificações locais aprovadas com a fixture sintética, incluindo 8 cenários de checklist para execução manual no Apps Script.
+- Conversão nativa e instalação não concluídas pelo conector; homologação real e release continuam pendentes. Nenhuma alteração em produção.
+
+
 ## 2026-12-02 — Sprint 06 (Alpha integrada, não homologada)
 
 - Integração dos protótipos de inventário, central de auditoria e consulta em uma única candidata, preservando comandos anteriores.
