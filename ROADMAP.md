@@ -10,7 +10,10 @@
 - [ ] Homologar a candidata S04 em ambiente isolado; revisar demais CRMs e critérios de prioridade.
 - [x] Sprint 05 — candidata local de navegação gerencial e consulta individual somente leitura; 28 verificações locais e 33 de regressão aprovadas.
 - [ ] Homologar consulta S05, revisar indicadores e concluir redesign dos dashboards.
-- [ ] Integrar protótipos de navegação e auditoria antes da homologação geral.
+- [x] Integrar protótipos de navegação e auditoria na candidata S06.
+- [x] Executar regressões locais S02–S05 e testes de integração S06: 104 verificações aprovadas.
+- [ ] Executar homologação em ambiente isolado com fixture sintética; testar rotinas completas somente em ambiente autorizado.
+- [ ] Revisar escopos, gatilhos, propriedades, desempenho, indicadores e plano de rollback.
 - [ ] Sprint 06 — testes de regressão e homologação integrada.
 - [ ] Sprint 07 — release 1.0, documentação definitiva e plano de rollback.
 - [ ] Sprint 08 — portfólio anonimizado, demonstração e métricas autorizadas.
