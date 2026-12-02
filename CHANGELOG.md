@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H04: consistência de consultas e configuração regional (parcial)
+
+- Capturas da operadora confirmam consulta positiva com duas linhas de vínculos oficiais, três linhas brutas de alertas e registros de acompanhamento; consulta negativa apresenta zero resultados nas 11 fontes.
+- Metadados nativos confirmam localidade pt_BR, fuso America/Sao_Paulo e 42 abas visíveis. Evidências privadas arquivadas.
+- Pendentes: detalhes expandidos, reexecução integrada após ajuste regional, fuso do projeto Apps Script, revisão de escopos/gatilhos e verificação de integridade. Release permanece bloqueada; sem alteração em produção.
+
 ## 2026-12-02 — H03: verificação visual e funcional de leitura
 
 - Cinco interfaces verificadas com capturas e saídas fornecidas pela operadora: visão gerencial, auditoria, gestão, ficha de consulta e navegação simulada. Evidências privadas arquivadas; links e detalhes não exercitados integralmente.
