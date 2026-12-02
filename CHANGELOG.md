@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — S14: preparação da homologação funcional
+
+- 11/11 cenários locais de atribuição por canal confirmados com dados sintéticos, incluindo duplicidade, ambiguidade e recorte mensal. Divergências legadas reproduzidas, não corrigidas.
+- Regressões S12 (20/20) e S13 (25/25) reexecutadas separadamente. Matriz de 20 cenários de homologação e 8 decisões de política preparadas.
+- Fixture sintética de 42 abas gerada; conversão nativa recusada pelo conector. Homologação no Apps Script, decisões de negócio, teste de restauração e migração autorizada pendentes. Nenhuma alteração em produção; código interno não publicado.
+
 ## 2026-12-02 — S13: auditoria de contratos e consumidores
 
 - Inventário lexical de dependências comerciais e comparação reproduzível de contratos antigos e experimentais. Foram identificados dois consumidores de produtividade ainda vinculados a um predicado de elegibilidade distinto.
