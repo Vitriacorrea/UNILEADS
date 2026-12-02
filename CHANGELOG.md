@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H05: aprovação parcial das políticas de negócio
+
+- Supervisão confirmou seis das oito políticas da matriz S14: elegibilidade com flag negativa, critérios compartilhados entre consumidores comerciais, revisão de dados inconsistentes, bloqueio de vínculos conflitantes, validação de identidade/datas e faixas operacionais de prioridade. Matriz de decisões arquivada em privado.
+- P06 (classificação de eventos e modalidades) e P07 (classificação e período de verba) permanecem pendentes de validação das fontes de referência. Aprovação não equivale à implementação, homologação integral ou autorização de implantação. Sem alteração de produção.
+
 ## 2026-12-02 — H04: conferência de acionadores
 
 - Captura fornecida pela operadora mostra zero acionadores instalados visíveis na conta examinada. A evidência não exclui acionadores simples no código ou acionadores instalados por outras contas.
