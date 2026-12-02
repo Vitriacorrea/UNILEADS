@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H03: verificação visual e funcional de leitura
+
+- Cinco interfaces verificadas com capturas e saídas fornecidas pela operadora: visão gerencial, auditoria, gestão, ficha de consulta e navegação simulada. Evidências privadas arquivadas; links e detalhes não exercitados integralmente.
+- Simulação indica redução de 42 para 20 abas visíveis (22 candidatas à ocultação); aba desconhecida preservada. Leitura posterior de metadados confirmou 42 abas ainda visíveis, sem aplicação da simulação.
+- Melhoria proposta: distinção visual entre linhas, registros distintos e pessoas, filtros por estado de auditoria, resumo por vínculo e padronização de fuso. Fuso da fixture divergente detectado, sem alteração automática. Integridade de todos os valores/fórmulas, permissões, gatilhos, regras e testes mutadores pendentes. Release bloqueada.
+
 ## 2026-12-02 — H02: validação integrada nativa
 
 - Resultado textual da operadora para o laboratório S12: 7/7 valores de referência conformes. Oito de nove fontes gerenciais legíveis, coerente com a ausência prevista de uma fonte na fixture. AVA sinaliza grupo para revisão; comparação comercial permanece experimental.
