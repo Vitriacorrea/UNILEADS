@@ -1,5 +1,13 @@
 # Histórico de evolução
 
+## 2026-12-02 — S09: reconciliação comercial
+
+- Revisão de consistência entre snapshots de metas e planejamento por código de evento; divergências sinalizadas sem escolher uma fonte automaticamente.
+- Separação entre conversão de etapas comerciais e proporção de aceites atribuídos por inscrição, sem confundir bases distintas.
+- Protótipo de validação de metas e cálculo de limites por modalidade, com 24 verificações locais aprovadas. Metas ausentes permanecem indisponíveis; fontes divergentes não produzem atingimento validado.
+- Evidências internas preservadas separadamente; não houve alteração em produção nem recontagem individual de vendas. Homologação e integração seguem pendentes.
+
+
 ## 2026-12-02 — S08: arquitetura e painel experimental
 
 - Separação inicial da candidata S06 em cinco partes com reconstrução verificável por SHA-256, sem alterar os bytes originais. O legado ainda não foi refatorado por domínio.
