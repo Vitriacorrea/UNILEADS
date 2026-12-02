@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H05: aprovação das oito políticas de negócio
+
+- Supervisão confirmou as duas políticas restantes de classificação comercial, eventos e verba cooperada. Matriz final 8/8 arquivada em privado, preservando a matriz parcial.
+- Aprovação de negócio não equivale a verificação independente das fontes institucionais nem implementação. H06 deve integrar os consumidores legados e executar regressão, comparação por registro e testes em cópia sintética separada, com restauração testada.
+- Integridade global, testes negativos adicionais, migração, homologação mutadora e restauração nativa pendentes. Release bloqueada; produção preservada.
+
 ## 2026-12-02 — H05: aprovação parcial das políticas de negócio
 
 - Supervisão confirmou seis das oito políticas da matriz S14: elegibilidade com flag negativa, critérios compartilhados entre consumidores comerciais, revisão de dados inconsistentes, bloqueio de vínculos conflitantes, validação de identidade/datas e faixas operacionais de prioridade. Matriz de decisões arquivada em privado.
