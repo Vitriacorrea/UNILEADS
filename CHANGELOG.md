@@ -1,5 +1,13 @@
 # Histórico de evolução
 
+## 2026-12-02 — S07: preparação de release
+
+- Protótipo independente e somente leitura de priorização de alertas por grupo; parâmetros explícitos ainda sujeitos a aprovação.
+- Contagens divergentes sinalizadas para revisão, sem soma de observações distintas como alertas únicos. 19 verificações locais aprovadas.
+- Critérios de aceite, impedimentos de release e plano de rollback documentados. O plano de restauração ainda não foi executado.
+- S06 permanece a candidata integrada; homologação real, instalação e publicação da versão 1.0 continuam pendentes.
+
+
 ## 2026-12-02 — Laboratório seguro S06
 
 - Subconjunto de leitura isolado para homologação das interfaces, sem rotinas legadas de escrita nem gatilhos de atualização.
