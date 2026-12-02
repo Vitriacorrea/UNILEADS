@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-A: motor candidato e comparação de atribuição
+
+- Implementação parcial de motor puro de elegibilidade por vínculo, classificação, eventos por aceite, verba por semestre e faixas de prioridade. Adaptador experimental do consumidor por canal, sem alterar o legado.
+- 55/55 testes locais aprovados, inclusive comparação com o consumidor antigo e reprodução de limitação de atribuição entre meses. Duplicatas comerciais idênticas mantidas em revisão por critério conservador, sujeito a confirmação; outras decisões de compatibilidade documentadas.
+- Log, demais consumidores, catálogo real, integração AVA, escrita, integridade e restauração nativa ainda pendentes. Pacote interno arquivado privadamente. Não instalar; release bloqueada e produção preservada.
+
 ## 2026-12-02 — H05: aprovação das oito políticas de negócio
 
 - Supervisão confirmou as duas políticas restantes de classificação comercial, eventos e verba cooperada. Matriz final 8/8 arquivada em privado, preservando a matriz parcial.
