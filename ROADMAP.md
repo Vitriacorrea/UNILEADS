@@ -1,7 +1,21 @@
 # Roadmap
 
+## Plano 1.0
+
+- [x] Sprint 01 — diagnóstico estático e levantamento inicial de requisitos.
+- [x] Sprint 02 — inventário e proposta de classificação das abas.
+- [x] Sprint 03 — protótipo local de central de auditoria.
+- [ ] Homologar a navegação e a central em ambiente isolado.
+- [ ] Sprint 04 — corrigir inconsistências dos CRMs e critérios de elegibilidade.
+- [ ] Sprint 05 — revisar dashboards e projetar consulta integrada de vínculos.
+- [ ] Sprint 06 — testes de regressão e homologação integrada.
+- [ ] Sprint 07 — release 1.0, documentação definitiva e plano de rollback.
+- [ ] Sprint 08 — portfólio anonimizado, demonstração e métricas autorizadas.
+
+Os itens marcados representam somente as entregas descritas, não a implantação das respectivas funcionalidades.
+
 ## Prioridade imediata
-- [ ] Homologar integralmente RC2 e agendamentos.
+- [ ] Homologar integralmente RC12.5 e agendamentos.
 - [ ] Confirmar menu, importações, backups e navegação.
 - [ ] Revisar dependências de abas antes de qualquer exclusão.
 
