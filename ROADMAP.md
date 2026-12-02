@@ -64,3 +64,9 @@ Não publicar métricas institucionais reais como demonstração.
 - [x] Executar 42 verificações sintéticas e 12 comparações com o algoritmo legado.
 - [ ] Aprovar mudanças deliberadas, validar campos oficiais e conciliar apuração em ambiente autorizado.
 - [ ] Integrar motor S10 e reconciliação S09, substituir regras duplicadas após regressão e homologar.
+
+## S11 — Refatoração incremental
+- [x] Centralizar seis funções puras e preservar contratos de compatibilidade.
+- [x] Reexecutar 170 verificações de regressão e 15 grupos diferenciais.
+- [ ] Auditar consumidores com políticas distintas e aprovar migração comercial.
+- [ ] Integrar S07/S08 e fluxo de validação comercial em laboratório; homologar antes de qualquer release.
