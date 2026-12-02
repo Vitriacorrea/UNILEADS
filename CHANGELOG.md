@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: setup nativo e estado de referência
+
+- Capturas da operadora e leitura direta confirmam quatro abas sintéticas, configuração regional, marcador, linha fictícia do CRM com três campos oficiais vazios, campos manuais preenchidos, fórmula de controle preservada, fonte de referência e diário sem eventos no intervalo inspecionado.
+- Evidência privada arquivada. Instalação relatada pela operadora; nenhum comando de atualização executado pelo assistente. Validação de dados apenas observada na captura; escopos, acionadores e integridade global pendentes.
+- Próximo gate: preparar backup e plano nativo de três patches, antes de qualquer aplicação. Release e demais módulos bloqueados.
+
 ## 2026-12-02 — H06-E: conferência pré-instalação
 
 - Nova planilha sintética exclusiva identificada; título, marcador, localidade e fuso confirmados por leitura. Detectada divergência de nome da aba inicial, cuja correção precede o setup.
