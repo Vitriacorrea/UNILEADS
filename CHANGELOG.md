@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: candidata de laboratório de escrita dedicado
+
+- Executor restrito a fixture literal de uma linha comercial e três células, com guard de ID/título/marcador/abas, lock de documento, backup de intervalos e diário persistente encadeado, reconciliação de interrupções e reversão condicionada à integridade.
+- 28/28 novos cenários com dublês dos serviços, regressões H06-D/C/B/A 31/37/26/55 aprovadas; 177 verificações parcialmente sobrepostas. Nenhuma execução nativa. Manifesto verificado; pacote interno arquivado privadamente.
+- Diário no próprio arquivo não substitui backup externo; lock não impede edição humana, não há transação nativa atômica nem autoria autenticada. Estado divergente exige intervenção. Escopo AVA e demais módulos, restauração integral e release pendentes. Próximo gate: instalação exclusivamente em nova fixture e evidências da execução nativa. Produção preservada.
+
 ## 2026-12-02 — H06-D: integridade e reversão simulada
 
 - Planos determinísticos com fingerprints SHA-256 das entradas contratadas, recálculo antes de aplicar em memória, proteção de campos e fórmulas, histórico encadeado com referência externa, bloqueio de replay e reversão da última operação sem sobrescrever edições posteriores.
