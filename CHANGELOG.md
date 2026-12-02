@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H01: ambiente sintético nativo confirmado
+
+- Operadora converteu a fixture para Google Sheets. Conferidos tipo nativo, ID distinto de produção, 42 abas na ordem esperada, marcador de isolamento e amostras de registros fictícios.
+- Bundle de laboratório configurado com o identificador privado da fixture, com verificação de sintaxe local. Identificador e código configurado permanecem privados.
+- Instalação, revisão de permissões e execução dos testes no Apps Script continuam pendentes. Nenhuma alteração em produção.
+
 ## 2026-12-02 — H01: início da homologação nativa
 
 - Regressão S12 reexecutada localmente: 20/20. Fixture XLSX comparada com a referência sintética: 42/42 abas, 361 células preenchidas, zero divergências.
