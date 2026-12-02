@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H04: conferência de acionadores
+
+- Captura fornecida pela operadora mostra zero acionadores instalados visíveis na conta examinada. A evidência não exclui acionadores simples no código ou acionadores instalados por outras contas.
+- Revisão de configuração e evidências funcionais de leitura concluídas no escopo observado. Integridade global, testes negativos adicionais, regras de negócio, rotinas de escrita e restauração nativa permanecem pendentes.
+- Próxima etapa: H05, aprovação das políticas divergentes sem alteração da produção. Release bloqueada.
+
 ## 2026-12-02 — H04: revisão de configuração e escopos
 
 - Capturas da operadora confirmam fuso de São Paulo no projeto vinculado à fixture, V8 ativo e dois escopos OAuth (interface do contêiner e planilha atual). O segundo admite escrita, portanto não comprova isolamento somente leitura por si só.
