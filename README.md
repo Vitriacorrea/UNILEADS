@@ -2,7 +2,7 @@
 
 Sistema integrado de gestão educacional e inteligência operacional, desenvolvido com JavaScript, Google Apps Script e Google Sheets.
 
-> Case de portfólio. Documentação anonimizada, sem dados de estudantes, credenciais ou acesso ao ambiente de produção. Evolução 1.0: candidata interna S11, laboratório S12 e portfólio S16; release ainda bloqueado.
+> Case de portfólio. Documentação anonimizada, sem dados de estudantes, credenciais ou acesso ao ambiente de produção. Evolução 1.0: candidata interna S11, laboratório de conciliação H08-B2 e demonstração pública S16. A versão 1.0 permanece bloqueada.
 
 ## Problema
 Processos comerciais, acadêmicos e administrativos distribuídos entre relatórios, controles e históricos dificultavam a priorização de atividades, a rastreabilidade e a análise gerencial.
@@ -53,7 +53,7 @@ flowchart LR
 
 O desenvolvimento combina levantamento de requisitos, regras de negócio, análise de dependências, planejamento por sprints, testes locais e homologação em ambiente separado. As entregas públicas são sintetizadas e não contêm código de produção, dados de estudantes ou acesso aos sistemas internos.
 
-## Estado — S16
+## Evolução do projeto
 As 16 sprints de desenvolvimento e consolidação do case possuem entregáveis documentados. S11 é a candidata interna; S12 integra os protótipos de leitura em laboratório; S13 mapeia divergências; S14 prepara homologação; S15 valida recuperação local de artefatos; S16 disponibiliza o case e a demonstração independente com 11 verificações executadas no Chromium.
 
-A homologação nativa no Apps Script, as decisões de negócio pendentes, a migração autorizada, a restauração de dados e configurações e a medição de impacto operacional ainda não foram concluídas. A versão 1.0 não está liberada. Não houve atualização em produção nas sprints de reestruturação. Este projeto possui apoio de IA e não é um produto oficial da instituição. Este repositório público não contém código de produção ou dados reais.
+Na H08-B2, foram testadas prévias dos CRMs e a planilha sintética foi verificada no Google Sheets. A homologação do Apps Script, as rotinas de escrita, as integrações operacionais, a migração autorizada e a medição de impacto seguem pendentes. A versão 1.0 não está liberada. Não houve atualização em produção nas sprints de reestruturação. Este projeto possui apoio de IA e não é um produto oficial da instituição. Este repositório público não contém código de produção ou dados reais.
