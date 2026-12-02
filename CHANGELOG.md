@@ -1,5 +1,14 @@
 # Histórico de evolução
 
+## 2026-12-02 — Sprint 06 (Alpha integrada, não homologada)
+
+- Integração dos protótipos de inventário, central de auditoria e consulta em uma única candidata, preservando comandos anteriores.
+- Simulação de navegação sem aplicar mudanças; nomes desconhecidos preservam visibilidade e organização automática requer opção explícita.
+- 104 verificações locais aprovadas na candidata integrada (89 regressões e 15 verificações adicionais), sem equivalência a homologação no Sheets.
+- Fixture exclusivamente sintética para testes de interface e plano de homologação; execução real, revisão de escopos e gatilhos, redesign integral e implantação continuam pendentes.
+
+Código interno e metadados institucionais não publicados.
+
 ## 2026-12-02 — Sprint 05 (Alpha, não homologada)
 
 - Protótipo integrado de interface lateral com navegação gerencial pelos cinco painéis e indicação da data de consolidação, sem confundir essa data com atualidade das fontes.
