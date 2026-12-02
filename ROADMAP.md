@@ -6,7 +6,8 @@
 - [x] Sprint 02 — inventário e proposta de classificação das abas.
 - [x] Sprint 03 — protótipo local de central de auditoria.
 - [ ] Homologar a navegação e a central em ambiente isolado.
-- [ ] Sprint 04 — corrigir inconsistências dos CRMs e critérios de elegibilidade.
+- [x] Sprint 04 — candidata local para consistência de importações, isolamento de fontes e elegibilidade; 33 verificações locais aprovadas.
+- [ ] Homologar a candidata S04 em ambiente isolado; revisar demais CRMs e critérios de prioridade.
 - [ ] Sprint 05 — revisar dashboards e projetar consulta integrada de vínculos.
 - [ ] Sprint 06 — testes de regressão e homologação integrada.
 - [ ] Sprint 07 — release 1.0, documentação definitiva e plano de rollback.
