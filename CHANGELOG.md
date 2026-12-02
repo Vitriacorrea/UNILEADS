@@ -1,5 +1,12 @@
 # Histórico de evolução
 
+## 2026-12-02 — S15: segurança e recuperação de artefatos
+
+- Restaurador local com validação de manifesto, tamanho, SHA-256 e caminhos, sem sobrescrever destinos existentes. 18/18 testes aprovados, incluindo arquivos adulterados, ausentes, duplicados e caminhos inseguros.
+- Ensaio local recuperou 4/4 pacotes S11–S14 byte a byte, conferiu 41 hashes internos, reconstruiu a candidata S11 e verificou a estrutura do XLSX sintético de 42 abas.
+- Runbook de backup, interrupção e rollback preparado. A restauração local não equivale à restauração de uma planilha nativa, dados operacionais, projeto vinculado ou gatilhos. RPO/RTO e aprovação institucional pendentes. G09 parcialmente atendido; release bloqueada.
+- Nenhuma mudança em produção nem publicação de dados reais ou código interno.
+
 ## 2026-12-02 — S14: preparação da homologação funcional
 
 - 11/11 cenários locais de atribuição por canal confirmados com dados sintéticos, incluindo duplicidade, ambiguidade e recorte mensal. Divergências legadas reproduzidas, não corrigidas.
