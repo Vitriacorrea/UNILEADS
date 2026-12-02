@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-B: consumidores comerciais em modo sombra
+
+- Prévia compartilhada de métricas por período, aceites por evento, verba semestral e segmento de matrículas do log. Totais observados separados de totais aptos a comparação; publicação sempre desabilitada.
+- 26/26 novos testes locais e 55/55 regressões H06-A, incluindo fixture sintética S14, metas duplicadas, preservação do histórico em matrizes e recálculo da análise quando a base muda. Suítes com sobreposição parcial.
+- Consumidores originais permanecem intactos. Não houve gravação, homologação nativa ou migração definitiva. Pendentes: catálogo real, políticas adicionais de duplicatas idênticas e canal entre meses, funil e demais campos de planejamento, atualização de CRMs e recuperação nativa. Release bloqueada.
+
 ## 2026-12-02 — H06-A: motor candidato e comparação de atribuição
 
 - Implementação parcial de motor puro de elegibilidade por vínculo, classificação, eventos por aceite, verba por semestre e faixas de prioridade. Adaptador experimental do consumidor por canal, sem alterar o legado.
