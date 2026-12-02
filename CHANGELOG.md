@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H01: primeiro checklist nativo de leitura
+
+- Resultado do checklist S06-laboratorio enviado pela operadora: 8/8 verificações PASS em ambiente sintético nativo. Evidência textual arquivada privadamente; execução não observada diretamente pelo assistente.
+- Validação limitada às oito condições de leitura, consulta, reconhecimento de auditorias, painéis e simulação de navegação. Não comprova integração S12, invariância de toda a planilha, permissões/gatilhos ou rotinas mutadoras.
+- Próximo gate: execução do painel integrado S12 e comparação com a fixture sintética. Release 1.0 continua bloqueada; sem alteração em produção.
+
 ## 2026-12-02 — H01: ambiente sintético nativo confirmado
 
 - Operadora converteu a fixture para Google Sheets. Conferidos tipo nativo, ID distinto de produção, 42 abas na ordem esperada, marcador de isolamento e amostras de registros fictícios.
