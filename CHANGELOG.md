@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H02: validação integrada nativa
+
+- Resultado textual da operadora para o laboratório S12: 7/7 valores de referência conformes. Oito de nove fontes gerenciais legíveis, coerente com a ausência prevista de uma fonte na fixture. AVA sinaliza grupo para revisão; comparação comercial permanece experimental.
+- Evidência privada arquivada. Execução relatada pela operadora, não observada diretamente pelo assistente. Resultados não equivalem a aprovação das políticas, testes negativos, integridade antes/depois ou homologação integral.
+- Próximos gates: reexecução, interfaces restantes, testes negativos em ambiente isolado e revisão de escopos/gatilhos. Release bloqueada; produção preservada.
+
 ## 2026-12-02 — H01: primeiro checklist nativo de leitura
 
 - Resultado do checklist S06-laboratorio enviado pela operadora: 8/8 verificações PASS em ambiente sintético nativo. Evidência textual arquivada privadamente; execução não observada diretamente pelo assistente.
