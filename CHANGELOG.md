@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: conferência pré-instalação
+
+- Nova planilha sintética exclusiva identificada; título, marcador, localidade e fuso confirmados por leitura. Detectada divergência de nome da aba inicial, cuja correção precede o setup.
+- Candidata parametrizada privadamente, anotação de escopo existente posicionada no topo do arquivo, sintaxe verificada e 28/28 testes com dublês do pacote original reexecutados. Nenhuma instalação ou escrita nativa; homologação e release pendentes.
+
 ## 2026-12-02 — H06-E: candidata de laboratório de escrita dedicado
 
 - Executor restrito a fixture literal de uma linha comercial e três células, com guard de ID/título/marcador/abas, lock de documento, backup de intervalos e diário persistente encadeado, reconciliação de interrupções e reversão condicionada à integridade.
