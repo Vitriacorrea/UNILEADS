@@ -1,5 +1,10 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-E: interrupção antes da escrita e reconciliação
+
+- Resultados da operadora confirmam interrupção simulada anterior à escrita e reconciliação SEM_ESCRITA. Leitura direta limitada confirma três eventos encadeados, três campos oficiais ainda vazios, campos manuais, fórmula e fonte iguais ao baseline. SHA-256 dos dois novos eventos recalculados localmente e coincidentes; evento inicial não recalculado nesta etapa.
+- Evidência privada arquivada. Próximo teste: interrupção após gravação restrita e reconciliação. Restauração, integridade global, escopos, acionadores e release pendentes. Produção não alterada.
+
 ## 2026-12-02 — H06-E: preparação nativa do plano
 
 - Resultado fornecido pela operadora: PREPARADO, três patches. Leitura direta dos intervalos sintéticos confirma primeiro evento do diário com backup, hash do plano coincidente, campos oficiais ainda vazios, campos manuais e fórmula preservados. Evidência privada arquivada; hash do evento não revalidado independentemente nesta leitura.
