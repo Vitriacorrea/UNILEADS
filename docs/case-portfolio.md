@@ -28,8 +28,14 @@ As suítes possuem escopos e sobreposições diferentes; não equivalem a cobert
 ## Demonstração
 [HTML independente](../examples/demo-s16.html): baixe o arquivo e abra no navegador. Sem autenticação, dados reais, acesso a planilhas ou escrita. O código público exemplifica princípios de engenharia, não contém a lógica institucional.
 
+## Conciliação e homologação sintética
+
+A etapa H08-B2 evoluiu o laboratório com prévias comerciais, de pós-venda, pós-graduação, recuperação, evasões, retenção e convênios. A conciliação usa o vínculo quando uma pessoa tem mais de uma matrícula. Uma oferta segue no funil até existir uma matrícula elegível com aceite. O fluxo de recuperação distingue a autorização registrada na captura e a reabertura observada em fonte oficial.
+
+O trabalho integrou levantamento de requisitos, modelagem de identidade, análise de dados e regras de negócio, testes de regressão e design da navegação por área. Foram executados 25 cenários novos e 53 verificações de regressão em dados sintéticos. A cópia de homologação no Google Sheets passou por verificação de fórmulas, recálculo, gráfico e validação de dados. A execução do menu no Apps Script e a escrita operacional seguem pendentes.
+
 ## Status
-S11 é candidata interna; S12 é laboratório de leitura. Homologação nativa, aprovação de políticas, migração e restauração autorizada ainda pendentes. Release 1.0 bloqueado. Não houve atualização em produção nas sprints de reestruturação.
+H08-B2 é uma evolução do laboratório interno. A versão 1.0 permanece bloqueada até a homologação das rotinas de escrita, integrações e recuperação de falhas, além da autorização de migração.
 
 ## Competências
 Análise de requisitos, modelagem, JavaScript, automação, QA, Git, documentação, confiabilidade e gestão de produto. O projeto foi desenvolvido com apoio de IA; a contribuição pessoal deve ser descrita com precisão em entrevistas.
