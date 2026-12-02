@@ -58,3 +58,9 @@ Não publicar métricas institucionais reais como demonstração.
 - [x] Prototipar validação por código e limites semestrais; 24 verificações locais aprovadas.
 - [ ] Criar fixture comercial de elegibilidade e reconciliar registros brutos, incluindo exclusões, datas, duplicidades e eventos concorrentes.
 - [ ] Validar classificação, período e atualidade das fontes; homologar e integrar ao dashboard.
+
+## S10 — Elegibilidade comercial
+- [x] Implementar motor puro experimental com motivos por registro e atribuição separada por evento e período.
+- [x] Executar 42 verificações sintéticas e 12 comparações com o algoritmo legado.
+- [ ] Aprovar mudanças deliberadas, validar campos oficiais e conciliar apuração em ambiente autorizado.
+- [ ] Integrar motor S10 e reconciliação S09, substituir regras duplicadas após regressão e homologar.
