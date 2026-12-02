@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H06-C: planejamento seguro de atualização de CRMs
+
+- Prévia local de importação AVA por identidade completa do registro, prioridade operacional aprovada, adoção inequívoca de legado e preservação de campos manuais; atualização restrita de três campos oficiais do CRM comercial; verificação de autorização de recuperação por chave exata, sem presumir reabertura.
+- 37/37 novos testes, 26/26 regressões H06-B e 55/55 H06-A (suítes parcialmente sobrepostas). Testes com matrizes fictícias, sem escrita nativa. Fixture anterior de leitura exige ampliação de contrato para homologação de escrita.
+- Identidade de snapshots legados, validações, fórmulas de novas linhas, atuais fontes de autorização, demais CRMs, histórico, backup e rollback ainda exigem integração e homologação. Pacote interno privado; não instalar. Produção preservada e release bloqueada.
+
 ## 2026-12-02 — H06-B: consumidores comerciais em modo sombra
 
 - Prévia compartilhada de métricas por período, aceites por evento, verba semestral e segmento de matrículas do log. Totais observados separados de totais aptos a comparação; publicação sempre desabilitada.
