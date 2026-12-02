@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H04: revisão de configuração e escopos
+
+- Capturas da operadora confirmam fuso de São Paulo no projeto vinculado à fixture, V8 ativo e dois escopos OAuth (interface do contêiner e planilha atual). O segundo admite escrita, portanto não comprova isolamento somente leitura por si só.
+- Painel de sete dias mostra 19 execuções, 0% de erros exibidos e um usuário; não equivale a 19 testes aprovados. Evidências privadas arquivadas com identificador do projeto ocultado.
+- Tela de acionadores ainda não recebida; integridade global, testes negativos e mutadores, políticas e restauração nativa pendentes. Release bloqueada.
+
 ## 2026-12-02 — H04: reexecução integrada e detalhes de consulta
 
 - Operadora forneceu nova saída nativa S12 após ajuste regional: seis blocos de resultados coincidem integralmente com H02, incluindo 10 indicadores de referência. Consulta expandida confirma dois vínculos distintos, três linhas brutas AVA (duas distintas), acompanhamento e recuperação sem autorização presumida.
