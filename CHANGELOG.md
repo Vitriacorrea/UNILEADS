@@ -1,5 +1,11 @@
 # Histórico de evolução
 
+## 2026-12-02 — H01: início da homologação nativa
+
+- Regressão S12 reexecutada localmente: 20/20. Fixture XLSX comparada com a referência sintética: 42/42 abas, 361 células preenchidas, zero divergências.
+- Roteiro de homologação separado por ambiente: laboratório de leitura, testes de consumidores e teste mutador posterior. Nova tentativa de conversão nativa recusada pelo conector; instalação e execução Apps Script não confirmadas.
+- Próximo gate: conversão privada pelo operador e validação do ambiente sintético. Nenhuma alteração em produção; release 1.0 bloqueada.
+
 ## 2026-12-02 — S16: consolidação do portfólio
 
 - Case técnico, apresentação em PDF, roteiro de entrevistas e demonstração independente com dados fictícios preparados. Publicação do HTML demonstrativo e do case técnico, sem código institucional.
