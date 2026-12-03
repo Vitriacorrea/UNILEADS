@@ -32,10 +32,14 @@ As suítes possuem escopos e sobreposições diferentes; não equivalem a cobert
 
 A etapa H08-B2 evoluiu o laboratório com prévias comerciais, de pós-venda, pós-graduação, recuperação, evasões, retenção e convênios. A conciliação usa o vínculo quando uma pessoa tem mais de uma matrícula. Uma oferta segue no funil até existir uma matrícula elegível com aceite. O fluxo de recuperação distingue a autorização registrada na captura e a reabertura observada em fonte oficial.
 
-O trabalho integrou levantamento de requisitos, modelagem de identidade, análise de dados e regras de negócio, testes de regressão e design da navegação por área. Foram executados 25 cenários novos e 53 verificações de regressão em dados sintéticos. A cópia de homologação no Google Sheets passou por verificação de fórmulas, recálculo, gráfico e validação de dados. A execução do menu no Apps Script e a escrita operacional seguem pendentes.
+O trabalho integrou levantamento de requisitos, modelagem de identidade, análise de dados e regras de negócio, testes de regressão e design da navegação por área. Foram executados 25 cenários novos e 53 verificações de regressão em dados sintéticos. A cópia de homologação no Google Sheets passou por verificação de fórmulas, recálculo, gráfico e validação de dados. O menu e as prévias passaram por validação no Apps Script.
+
+## Gravação controlada no laboratório
+
+As etapas H08-C e H08-D validaram, no Apps Script da planilha sintética, a importação de alertas de retenção em vários lotes, a reversão em ordem inversa e a gravação controlada nos módulos de Recuperação e Comercial. As rotinas conferem os vínculos nas fontes antes de escrever e preservam colunas manuais. A etapa Comercial testou o aceite elegível, as exclusões, a matrícula sem aceite e o lead sem RU. Os testes nativos confirmaram a restauração da amostra após cada operação.
 
 ## Status
-H08-B2 é uma evolução do laboratório interno. A versão 1.0 permanece bloqueada até a homologação das rotinas de escrita, integrações e recuperação de falhas, além da autorização de migração.
+A versão 1.0 permanece bloqueada. A validação de escrita cobre somente as rotinas sintéticas descritas acima. A integração dos demais módulos, a recuperação operacional e a autorização de migração continuam pendentes.
 
 ## Competências
 Análise de requisitos, modelagem, JavaScript, automação, QA, Git, documentação, confiabilidade e gestão de produto. O projeto foi desenvolvido com apoio de IA; a contribuição pessoal deve ser descrita com precisão em entrevistas.
