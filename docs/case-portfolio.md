@@ -38,6 +38,8 @@ O trabalho integrou levantamento de requisitos, modelagem de identidade, anális
 
 As etapas H08-C e H08-D validaram, no Apps Script da planilha sintética, a importação de alertas de retenção em vários lotes, a reversão em ordem inversa e a gravação controlada nos módulos de Recuperação e Comercial. As rotinas conferem os vínculos nas fontes antes de escrever e preservam colunas manuais. A etapa Comercial testou o aceite elegível, as exclusões, a matrícula sem aceite e o lead sem RU. Os testes nativos confirmaram a restauração da amostra após cada operação.
 
+As etapas seguintes conectaram os painéis Geral, Comercial e Equipe a um histórico de aceites com seletor único. A conciliação distingue uma captura ausente de um mês válido com zero aceites. Os testes de Pós-venda e Pós-graduação ampliaram o executor controlado para registrar evidências de pendências e aceite em colunas de auditoria, com reversão verificada nos dois módulos.
+
 ## Status
 A versão 1.0 permanece bloqueada. A validação de escrita cobre somente as rotinas sintéticas descritas acima. A integração dos demais módulos, a recuperação operacional e a autorização de migração continuam pendentes.
 
