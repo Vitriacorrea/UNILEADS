@@ -40,8 +40,13 @@ As etapas H08-C e H08-D validaram, no Apps Script da planilha sintética, a impo
 
 As etapas seguintes conectaram os painéis Geral, Comercial e Equipe a um histórico de aceites com seletor único. A conciliação distingue uma captura ausente de um mês válido com zero aceites. Os testes de Pós-venda e Pós-graduação ampliaram o executor controlado para registrar evidências de pendências e aceite em colunas de auditoria, com reversão verificada nos dois módulos.
 
+## Planejamento e operação
+
+A cópia de homologação reúne acompanhamento acadêmico, SLA, agenda, quadro semanal de tarefas e planejamento comercial. Os cenários testados incluem um feriado fictício, mudança de semana, projeção com captura ausente e despesas fictícias separadas por situação na data de referência. O quadro semanal funciona no Sheets. A sincronização com um quadro externo segue pendente.
+
 ## Status
-A versão 1.0 permanece bloqueada. A validação de escrita cobre somente as rotinas sintéticas descritas acima. A integração dos demais módulos, a recuperação operacional e a autorização de migração continuam pendentes.
+
+A regressão H09 combinou testes locais, leitura de resultados no Sheets e execução de rotinas no Apps Script. Os resultados estão na [documentação de homologação](testes-e-homologacao.md). A versão 1.0 permanece bloqueada até a validação da migração e sua autorização.
 
 ## Competências
 Análise de requisitos, modelagem, JavaScript, automação, QA, Git, documentação, confiabilidade e gestão de produto. O projeto foi desenvolvido com apoio de IA; a contribuição pessoal deve ser descrita com precisão em entrevistas.
