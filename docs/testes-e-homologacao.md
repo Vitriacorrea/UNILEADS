@@ -24,3 +24,9 @@ Registro de escopo e resultados reportados pela operadora durante o desenvolvime
 - Gatilhos e permissões em ambiente de teste.
 
 Resultados reais devem ser registrados sem dados pessoais. Testes sintéticos não substituem execução no Google Sheets.
+
+## Regressão consolidada H09
+
+Em 7 de dezembro de 2026, executei 175 verificações automatizadas em 11 suítes locais com dados sintéticos. A cobertura inclui duplicidade, múltiplos vínculos, preservação de campos manuais, interrupção e reversão. Na planilha de homologação, conferi resultados e validações em 17 abas. No Apps Script, o checklist geral retornou 8/8. Evasões, convênios e tarefas de renovação passaram com 5/5 cada, com restauração da amostra.
+
+A regressão cobre os cenários registrados. A liberação para produção continua condicionada a um ensaio de migração, validação de permissões e confirmação das configurações operacionais.
